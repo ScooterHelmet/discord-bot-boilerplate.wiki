@@ -9,7 +9,7 @@
 
 _Note: Must have all ready used Raspberry Pi Imager, or other tool, to flash install Ubuntu 20.04 LTS image onto an SD card_
 
-## Running Project Dex
+## Deploying this project to a Raspberry Pi
 1. Find your Raspberry Pi address (using MacOS) 
 ```shell
 ping ubuntu
