@@ -2,10 +2,10 @@
 
 * **Hardware**: [Cat6 Ethernet Cable](https://www.amazon.com/Ethernet-Cable-Meters-Network-Internet/dp/B00GBBSP6S/ref=sr_1_5?dchild=1&keywords=6%22+ethernet+cable&qid=1629051474&sr=8-5)
   * _Note: Connect Raspberry Pi to the router with Cat6 cable_
-* **Raspberry Pi Model**: [4B (4GB) or higher](https://www.amazon.com/Raspberry-Model-2019-Quad-Bluetooth/dp/B07TC2BK1X/ref=sr_1_3?dchild=1&keywords=Raspberry+Pi+4B&qid=1629051651&sr=8-3) 
-* **Recommended Imager:** [Official Raspberry Pi Imager](https://www.raspberrypi.org/software/)  
 * **OS Image**: [Ubuntu Server 20.04.2 LTS](https://wiki.ubuntu.com/FocalFossa/ReleaseNotes)
   * _Note: Raspberry Pi Imager v1.4 will display 2 options: `32-bit` & `64-bit`, choose the 64-bit server OS)_
+* **Raspberry Pi Model**: [4B (4GB) or higher](https://www.amazon.com/Raspberry-Model-2019-Quad-Bluetooth/dp/B07TC2BK1X/ref=sr_1_3?dchild=1&keywords=Raspberry+Pi+4B&qid=1629051651&sr=8-3) 
+* **Recommended Imager:** [Official Raspberry Pi Imager](https://www.raspberrypi.org/software/)  
 
 _Note: Must have all ready used Raspberry Pi Imager, or other tool, to flash install Ubuntu 20.04 LTS image onto an SD card_
 
